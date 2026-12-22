@@ -9,9 +9,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 the history of a record in its pages. No auditing, storage nor viewer code here: whatever is not about Filament belongs
 to auditor-laravel. Default branch `main` (PHP ≥ 8.4, Laravel 13, Filament ^5.8, PHPUnit 12.5 or 13).
 
-`docs/` (with `docs/sidebar.json`) is meant for the documentation site (auditor-docs, section `auditor-filament`), read
-from the highest `X.Y.Z` tag: `.github/workflows/docs-release.yml` asks auditor-docs to publish on each tag. Keep
-`docs/`, `README.md` and `skills/auditor-filament/SKILL.md` in step with the options of the plugin.
+`docs/` (with `docs/sidebar.json`) is published to the documentation site (auditor-docs, section `auditor-filament`), read
+from the highest `X.Y.Z` tag: `.github/workflows/docs-release.yml` asks auditor-docs to publish on each tag, and
+`docs-check.yml` builds the site with the `docs/` of a pull request. Keep `docs/`, `README.md` and
+`skills/auditor-filament/SKILL.md` in step with the options of the plugin.
 
 Dependency order: auditor (core) → auditor-eloquent-provider → auditor-laravel → this package. The CI runs
 against the released auditor-laravel: a change that needs its default branch requires `^x.y@dev` until the tag.
