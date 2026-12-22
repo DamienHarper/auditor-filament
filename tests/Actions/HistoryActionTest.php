@@ -68,7 +68,7 @@ final class HistoryActionTest extends TestCase
         for ($opening = 1; $opening <= 2; ++$opening) {
             $page->call('mountAction', $action);
             $this->one($this->document($page->getMountedActionModalHtml()), '[data-dh-auditor-history]');
-            $this->assertStringContainsString('(true ||', $page->getMountedActionModalHtml(), 'The links are always followed in place.');
+            $this->assertStringContainsString('(true ||', (string) $page->getMountedActionModalHtml(), 'The links are always followed in place.');
             $page->call('$refresh');
             $this->assertCount(0, $this->document($page->getMountedActionModalHtml())->querySelectorAll('[data-dh-auditor-history]'), 'Kept as it is by Livewire.');
             $page->call('unmountAction', false);

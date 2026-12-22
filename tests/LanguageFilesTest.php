@@ -27,7 +27,7 @@ final class LanguageFilesTest extends BaseTestCase
             $texts = require $file;
             $this->assertIsArray($texts);
             $this->assertSame(array_keys($expected), array_keys($texts), $file);
-            $this->assertStringContainsString(':label', $texts['history_of'], $file);
+            $this->assertStringContainsString(':label', (string) $texts['history_of'], $file);
         }
     }
 }
