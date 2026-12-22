@@ -1,0 +1,30 @@
+[
+  {
+    "type": "doc",
+    "id": "index",
+    "label": "Introduction"
+  },
+  {
+    "type": "category",
+    "label": "Getting started",
+    "items": [
+      "getting-started/installation"
+    ]
+  },
+  {
+    "type": "category",
+    "label": "Guides",
+    "items": [
+      {
+        "type": "doc",
+        "id": "viewer",
+        "label": "Viewer in a panel"
+      },
+      {
+        "type": "doc",
+        "id": "history",
+        "label": "History of a record"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+@livewire(\DH\AuditorFilament\Livewire\History::NAME, ['record' => $record, 'place' => 'modal', 'isInModal' => true, ...$options], key(\DH\AuditorFilament\Support\ReadableHistory::key($record, 'modal:'.$opening, $options)))

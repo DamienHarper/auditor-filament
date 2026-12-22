@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "auditor-filament",
+  "description": "Filament plugin for the auditor PHP audit log library: the audit log viewer in a panel, the history of a record on its page and in a slide-over.",
+  "folders": [
+    "docs",
+    "skills"
+  ],
+  "rules": [
+    "auditor-filament needs Filament 5.8 or later 5.x, Laravel 13 and PHP 8.4. The models are audited by damienharper/auditor-laravel, configured in config/auditor.php.",
+    "The plugin sets auditor.viewer.enabled, prefix, domain and layout itself: do not set them in config/auditor.php for the panel. The auditor.viewer.middleware of the application are added after the ones of the panel."
+  ]
+}
