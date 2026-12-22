@@ -5,3 +5,9 @@ parameters:
 
     paths:
         - src
+
+    ignoreErrors:
+        # NavigationItem::isActiveWhen(): activeWhen(), which replaces it, only exists since Filament 5.12
+        -
+            message: '#deprecated method isActiveWhen\(\)#'
+            path: src/AuditorPlugin.php
