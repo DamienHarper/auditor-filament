@@ -13,8 +13,8 @@ to auditor-laravel. Default branch `main` (PHP ≥ 8.4, Laravel 13, Filament ^5.
 from the highest `X.Y.Z` tag: `.github/workflows/docs-release.yml` asks auditor-docs to publish on each tag. Keep
 `docs/`, `README.md` and `skills/auditor-filament/SKILL.md` in step with the options of the plugin.
 
-Dependency order: auditor (core) → auditor-eloquent-provider → auditor-laravel → this package. auditor-laravel is
-required at `@dev`: the CI runs against its default branch until a version that satisfies the constraint is tagged.
+Dependency order: auditor (core) → auditor-eloquent-provider → auditor-laravel → this package. The CI runs
+against the released auditor-laravel: a change that needs its default branch requires `^x.y@dev` until the tag.
 
 ## Commands
 
