@@ -46,7 +46,7 @@ The plugin sets five options of `auditor.viewer` when the application boots, ove
 | `middleware` | the middleware of the panel, its authentication middleware, then yours (without the default `web` and `auth`) |
 | `layout` | the layout of the panel (`auditor-filament::layout`) |
 
-The other ones stay yours: `page_size`, `activity_graph`, `access_log`, `integrity`. The viewer has one URL, so it is
+The other ones stay yours: `page_size`, `cache`, `activity_graph`, `access_log`, `integrity`. The viewer has one URL, so it is
 no longer at `/audit`. The HTTP endpoint of the
 [MCP server](https://damienharper.github.io/auditor-docs/auditor-laravel/mcp), when it is on, follows the prefix of the
 viewer: `/admin/audit/mcp`.

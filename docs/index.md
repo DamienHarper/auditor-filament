@@ -41,9 +41,9 @@ Both apply the `read_scope` of auditor-laravel. See
 
 ## 📋 Requirements
 
-| Version | PHP    | Filament | Laravel | auditor-laravel |
-|---------|--------|----------|---------|-----------------|
-| 1.x     | >= 8.4 | 5        | 13      | >= 1.3          |
+| Version | PHP    | Filament          | Laravel | auditor-laravel |
+|---------|--------|-------------------|---------|-----------------|
+| 1.x     | >= 8.4 | 5 (>= 5.8)        | 13      | >= 1.3          |
 
 ## 🚀 Next
 

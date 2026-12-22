@@ -27,7 +27,7 @@
     "php": ">=8.4",
     "damienharper/auditor": "^5.3",
     "damienharper/auditor-eloquent-provider": "^1.3",
-    "damienharper/auditor-laravel": "^1.3@dev",
+    "damienharper/auditor-laravel": "^1.3",
     "filament/filament": "^5.8",
     "illuminate/contracts": "^13.0",
     "illuminate/database": "^13.0",
