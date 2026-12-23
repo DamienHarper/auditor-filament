@@ -80,6 +80,14 @@
     "sort-packages": true,
     "allow-plugins": {
       "php-http/discovery": false
+    },
+    "audit": {
+      "ignore": {
+        "PKSA-fzw3-cjhk-3239": {
+          "apply": "block",
+          "reason": "openspout 4 gets no fix and Filament requires it; the tests read no spreadsheet. Remove once Filament accepts openspout ^5.16.1."
+        }
+      }
     }
   },
   "extra": {
