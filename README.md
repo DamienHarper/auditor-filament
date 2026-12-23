@@ -18,6 +18,8 @@ in an audit log. It shows that log in your panel:
 
 It follows the color scheme and the SPA mode of the panel, and the access rules of auditor-laravel.
 
+The plugin is listed in the [Filament plugin directory](https://filamentphp.com/plugins/damien-harper-auditor).
+
 ## Quick start
 
 ```bash
