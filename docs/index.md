@@ -18,6 +18,8 @@ slug: /
 panel. auditor-laravel does the auditing: which models are audited, who is blamed, how long the entries are kept. This
 package only shows the result.
 
+The plugin is listed in the [Filament plugin directory](https://filamentphp.com/plugins/damien-harper-auditor).
+
 ## 🔍 What it adds
 
 | Class | What it shows |
