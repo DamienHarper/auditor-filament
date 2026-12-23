@@ -28,6 +28,10 @@ vendor/bin/phpunit --filter=AuditorPluginTest
 
 php-cs-fixer, phpstan and rector live in their own Composer projects under `tools/`: use the `composer` scripts.
 
+In `.github/workflows/`, every action is pinned to a full commit SHA with its version in a comment (`@<sha> # v7.0.1`),
+updated by Dependabot after a cooldown of 7 days: never a tag nor a branch. The reusable workflow of auditor-docs is pinned
+the same way and updated by hand.
+
 ## Architecture
 
 | Class | Path | Purpose |
